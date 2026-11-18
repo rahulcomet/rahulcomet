@@ -1,7 +1,7 @@
 ## Hi there
 
 ## About Me
-Hello, I'm Rahul Singh - Electrical Engineering graduate with a minor in Economics, interested in **Robotics, AI, and Software Development**.
+Hello, I'm Rahul Singh - Electrical Engineering graduate with a minor in Economics, interested in **Robotics and AI**.
 
 ## Connect with Me
 - Email: [rahulsingh.rs.career@gmail.com](mailto:rahulsingh.rs.career@gmail.com)
