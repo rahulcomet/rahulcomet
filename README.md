@@ -10,7 +10,7 @@
 
 ## About
 
-Electrical Engineering graduate from Purdue University with a minor in Economics. My interests span machine learning, AI infrastructure, robotics and software engineering. I contribute to open-source projects and build reproducible, practical engineering systems.
+Electrical Engineering graduate from Purdue, interested in AI, robotics and systems engineering.
 
 ## Open-source contributions
 
