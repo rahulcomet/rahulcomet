@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="title">
-  <title id="title">Rahul Singh</title>
-  <rect x="1" y="1" width="1198" height="166" rx="10" fill="#101417" stroke="#2E373B" stroke-width="2"/>
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
-    <text x="70" y="65" fill="#9ABD9C" font-size="36">$ whoami</text>
-    <text x="70" y="125" fill="#F1F2ED" font-size="56" font-weight="700">Rahul Singh</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Rahul Singh | AI, ML, Systems and Robotics</title>
+  <desc id="desc">A dark terminal window displaying whoami and interests.txt.</desc>
+  <rect x="1" y="1" width="1198" height="278" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 48H1199" stroke="#30363d" stroke-width="2"/>
+  <circle cx="27" cy="24" r="7" fill="#f87171"/>
+  <circle cx="49" cy="24" r="7" fill="#fbbf24"/>
+  <circle cx="71" cy="24" r="7" fill="#4ade80"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+    <text x="600" y="30" text-anchor="middle" font-size="19" fill="#8b949e">rahulcomet@github:~</text>
+    <text x="42" y="91" font-size="26" fill="#7ee787">$ whoami</text>
+    <text x="42" y="144" font-size="46" font-weight="700" fill="#e6edf3">Rahul Singh</text>
+    <text x="42" y="193" font-size="26" fill="#7ee787">$ cat interests.txt</text>
+    <text x="42" y="232" font-size="27" fill="#79c0ff">AI/ML | Robotics | Systems Engineering</text>
+    <text x="42" y="260" font-size="22" fill="#7ee787">$</text>
+    <rect x="72" y="243" width="12" height="22" rx="1" fill="#7ee787"/>
   </g>
 </svg>
