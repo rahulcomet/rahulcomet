@@ -15,21 +15,15 @@ Electrical Engineering graduate from Purdue, interested in AI, robotics and syst
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,bash,matlab&amp;perline=9" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, Bash, MATLAB"/>
-
-SQL
+<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,matlab&amp;perline=8" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, MATLAB"/>
 
 **AI, machine learning &amp; computer vision**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/>
-
-NumPy · pandas · Keras · XGBoost · YOLO · MediaPipe · TensorRT · Stable-Baselines3 · Gymnasium
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" alt="Keras" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="44" height="44"/>
 
 **Robotics &amp; embedded systems**
 
 <img src="https://skillicons.dev/icons?i=ros,raspberrypi" alt="ROS, Raspberry Pi"/>
-
-STM32 · Control systems
 
 **Software engineering &amp; databases**
 
@@ -37,9 +31,9 @@ STM32 · Control systems
 
 **Cloud, infrastructure &amp; tooling**
 
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,git,githubactions,vercel&amp;perline=8" alt="Linux, Docker, Kubernetes, AWS, Azure, Git, GitHub Actions, Vercel"/>
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,git,githubactions,vercel&amp;perline=9" alt="Linux, Docker, Kubernetes, AWS, Google Cloud, Azure, Git, GitHub Actions, Vercel"/>
 
-pytest · Bazel · Render
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" alt="pytest" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bazel/bazel-original.svg" alt="Bazel" width="44" height="44"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=render&amp;titles=false" alt="Render"/>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%"/>
