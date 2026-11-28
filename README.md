@@ -25,12 +25,6 @@ Electrical Engineering graduate from Purdue, interested in AI, robotics and syst
 
 <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,githubactions,aws,fastapi,nextjs,postgres" alt="Linux, Docker, Kubernetes, Git, GitHub Actions, AWS, FastAPI, Next.js, PostgreSQL"/>
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/rahulcomet"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulcomet&amp;theme=github-dark&amp;hide_border=true&amp;radius=8&amp;area=true" alt="GitHub contribution activity graph" width="100%"/></a>
-</p>
-
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%"/>
 </p>
