@@ -15,7 +15,7 @@ Electrical Engineering graduate from Purdue, interested in AI, robotics and syst
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,matlab&amp;perline=8" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, MATLAB"/>
+<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,matlab&amp;perline=8" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, MATLAB"/> <img src="./assets/hdl-icons.svg" alt="Verilog and VHDL" width="104" height="48"/>
 
 **AI, machine learning &amp; computer vision**
 
@@ -33,7 +33,7 @@ Electrical Engineering graduate from Purdue, interested in AI, robotics and syst
 
 <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,git,githubactions,vercel&amp;perline=9" alt="Linux, Docker, Kubernetes, AWS, Google Cloud, Azure, Git, GitHub Actions, Vercel"/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" alt="pytest" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bazel/bazel-original.svg" alt="Bazel" width="44" height="44"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=render&amp;titles=false" alt="Render"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" alt="pytest" width="44" height="44"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=render&amp;titles=false" alt="Render"/>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%"/>
