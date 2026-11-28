@@ -5,7 +5,6 @@
 <p align="center">
   <a href="mailto:rahulsingh.rs.career@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Arahulcomet+is%3Amerged+-user%3Arahulcomet"><img src="https://img.shields.io/badge/Open%20Source-Contributions-7957d5?style=flat-square&amp;logo=github" alt="Merged upstream contributions"/></a>
-  <a href="https://mlens.vercel.app"><img src="https://img.shields.io/badge/MarketLens-Live%20Demo-0891b2?style=flat-square&amp;logo=vercel" alt="MarketLens live demo"/></a>
 </p>
 
 ## About
@@ -44,7 +43,7 @@ Selected merged work across AI infrastructure, Kubernetes and agent memory syste
 | Project | Overview |
 | :--- | :--- |
 | [Solar Filament Segmentation](https://github.com/rahulcomet/solar-filament-segmentation) | Scientific instance segmentation with YOLO11, U-Net and multi-view boundary voting. Reproducible inference, checkpoint verification and observation-day validation. **0.463 local PQ / 0.37 public Kaggle PQ.** |
-| [MarketLens](https://github.com/rahulcomet/MarketLens) | Full-stack market intelligence dashboard using FastAPI, Next.js and Gemini-powered news summarization. [Live demo](https://mlens.vercel.app). |
+| [MarketLens](https://github.com/rahulcomet/MarketLens) | Full-stack market intelligence dashboard using FastAPI, Next.js and Gemini-powered news summarization. |
 | [Object Tracking System](https://github.com/rahulcomet/object-tracking-system) | Real-time object detection and tracking using YOLOv5, DeepSORT and optional TensorRT acceleration. |
 | [Robotics Arm Control](https://github.com/rahulcomet/RoboticsArmControl_ECE49022) | Raspberry Pi CM4 robotics control subsystem for a senior design project. |
 | [Lunar Lander](https://github.com/rahulcomet/lunar-lander-2D) | Deep Q-learning agent for Gymnasium's LunarLander environment. |
