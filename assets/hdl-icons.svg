@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="48" viewBox="0 0 104 48" role="img" aria-label="Verilog and VHDL">
+<title>Verilog and VHDL</title>
+<rect width="48" height="48" rx="10" fill="#242938"/><rect x="56" width="48" height="48" rx="10" fill="#242938"/>
+<g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 25H14V11H24V25H34V11H40" stroke="#f5a742"/><path d="M64 25H70V11H80V25H90V11H96" stroke="#60a5fa"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" text-anchor="middle" fill="#f1f5f9"><text x="24" y="39" font-size="10">Verilog</text><text x="80" y="39" font-size="12">VHDL</text></g>
+</svg>
