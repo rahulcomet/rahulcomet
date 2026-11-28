@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Rahul Singh | AI, ML, Systems and Robotics" width="100%"/>
+  <img src="./assets/banner.svg" alt="Rahul Singh" width="100%"/>
 </p>
 
 <p align="center">
