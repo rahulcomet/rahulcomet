@@ -15,15 +15,31 @@ Electrical Engineering graduate from Purdue, interested in AI, robotics and syst
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,bash" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, Bash"/>
+<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,bash,matlab&amp;perline=9" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, Bash, MATLAB"/>
 
-**AI &amp; machine learning**
+SQL
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV, scikit-learn"/>
+**AI, machine learning &amp; computer vision**
 
-**Systems &amp; development**
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/>
 
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,githubactions,aws,fastapi,nextjs,postgres" alt="Linux, Docker, Kubernetes, Git, GitHub Actions, AWS, FastAPI, Next.js, PostgreSQL"/>
+NumPy · pandas · Keras · XGBoost · YOLO · MediaPipe · TensorRT · Stable-Baselines3 · Gymnasium
+
+**Robotics &amp; embedded systems**
+
+<img src="https://skillicons.dev/icons?i=ros,raspberrypi" alt="ROS, Raspberry Pi"/>
+
+STM32 · Control systems
+
+**Software engineering &amp; databases**
+
+<img src="https://skillicons.dev/icons?i=fastapi,spring,react,nextjs,angular,postgres,mysql,mongodb&amp;perline=8" alt="FastAPI, Spring Boot, React, Next.js, Angular, PostgreSQL, MySQL, MongoDB"/>
+
+**Cloud, infrastructure &amp; tooling**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,git,githubactions,vercel&amp;perline=8" alt="Linux, Docker, Kubernetes, AWS, Azure, Git, GitHub Actions, Vercel"/>
+
+pytest · Bazel · Render
 
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%"/>
