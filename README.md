@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rahulsingh.rs.career@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a> · <a href="https://github.com/pulls?q=is%3Apr+author%3Arahulcomet+is%3Amerged+-user%3Arahulcomet">Open source</a>
+  <a href="mailto:rahulsingh.rs.career@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>&nbsp;
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Arahulcomet+is%3Amerged+-user%3Arahulcomet"><img src="./assets/open-source.svg" alt="Open source" width="99" height="20"/></a>
 </p>
 
 ## <img src="./assets/stack/heading.svg" alt="$ ls stack/" width="142"/>
