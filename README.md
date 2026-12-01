@@ -1,39 +1,45 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Rahul Singh" width="100%"/>
+  <img src="./assets/banner.svg" alt="Rahul Singh. AI/ML, Robotics, and Systems Engineering." width="100%"/>
 </p>
 
 <p align="center">
-  <a href="mailto:rahulsingh.rs.career@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Arahulcomet+is%3Amerged+-user%3Arahulcomet"><img src="https://img.shields.io/badge/Open%20Source-Contributions-7957d5?style=flat-square&amp;logo=github" alt="Merged upstream contributions"/></a>
+  <a href="mailto:rahulsingh.rs.career@gmail.com">Email</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3Arahulcomet+is%3Amerged+-user%3Arahulcomet">Merged PRs</a>
 </p>
 
-## About
-
-Electrical Engineering graduate from Purdue, interested in AI, robotics and systems engineering.
-
-## Technical stack
+## `$ ls stack/`
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,go,java,ts,js,matlab&amp;perline=8" alt="Python, C, C++, Go, Java, TypeScript, JavaScript, MATLAB"/> <img src="./assets/hdl-icons.svg" alt="Verilog and VHDL" width="104" height="48"/>
+<img src="./assets/stack/languages.svg" alt="Python, C, C++, Go, TypeScript" width="204"/>
 
-**AI, machine learning &amp; computer vision**
+**ML, vision & data**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" alt="Keras" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="44" height="44"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="44" height="44"/>
+<img src="./assets/stack/ml-vision-data.svg" alt="PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, NumPy, pandas" width="288"/>
 
-**Robotics &amp; embedded systems**
+**Cloud & infrastructure**
 
-<img src="https://skillicons.dev/icons?i=ros,raspberrypi" alt="ROS, Raspberry Pi"/>
+<img src="./assets/stack/cloud-infrastructure.svg" alt="Linux, Docker, Kubernetes, AWS, Google Cloud, Azure" width="246"/>
 
-**Software engineering &amp; databases**
+**Robotics**
 
-<img src="https://skillicons.dev/icons?i=fastapi,spring,react,nextjs,angular,postgres,mysql,mongodb&amp;perline=8" alt="FastAPI, Spring Boot, React, Next.js, Angular, PostgreSQL, MySQL, MongoDB"/>
+<img src="./assets/stack/robotics.svg" alt="ROS, MuJoCo, MATLAB" width="120"/>
 
-**Cloud, infrastructure &amp; tooling**
+<details>
+<summary>More tools</summary>
 
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,git,githubactions,vercel&amp;perline=9" alt="Linux, Docker, Kubernetes, AWS, Google Cloud, Azure, Git, GitHub Actions, Vercel"/>
+**More languages & HDL**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" alt="pytest" width="44" height="44"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=render&amp;titles=false" alt="Render"/>
+<img src="./assets/stack/languages-hdl.svg" alt="Java, JavaScript, Verilog, VHDL" width="162"/>
+
+**Web & databases**
+
+<img src="./assets/stack/web-databases.svg" alt="FastAPI, Spring, React, Next.js, Angular, PostgreSQL, MySQL, MongoDB" width="330"/>
+
+**Dev tools & hosting**
+
+<img src="./assets/stack/dev-tools-hosting.svg" alt="Git, pytest, Vercel, Render" width="162"/>
+
+</details>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%"/>
